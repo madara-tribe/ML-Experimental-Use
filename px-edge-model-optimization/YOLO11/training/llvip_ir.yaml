@@ -1,0 +1,7 @@
+# llvip_ir.yaml
+path: LLVIP_yolo   # ← 絶対パスに変更
+train: images/train
+val:   images/val
+
+nc: 1
+names: ["person"]

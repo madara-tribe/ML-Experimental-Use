@@ -1,0 +1,6 @@
+model,technique,backend,mean_ms,std_ms,min_ms,max_ms,p50_ms,p95_ms,speedup_x,note,timestamp
+YOLO11,Baseline,ORT_FP32,6.62,1.43,5.75,10.95,5.87,10.51,1.0,,2026-04-16 04:23:01
+YOLO11,ORT_Optimized,ORT_FP32,6.7,1.41,5.77,10.41,5.89,8.92,0.988,,2026-04-16 04:23:03
+YOLO11,FP16,ORT_FP16,6.0,1.25,4.56,7.84,5.43,7.8,1.104,,2026-04-16 04:23:09
+YOLO11,INT8_PTQ,ORT_INT8_CPU,979.04,284.87,759.04,1814.13,843.99,1659.33,0.007,CPU only,2026-04-16 04:24:58
+YOLO11,torch.compile,PyTorch_GPU,6.65,0.9,6.25,12.73,6.4,8.08,0.996,mode=default,2026-04-16 04:26:15

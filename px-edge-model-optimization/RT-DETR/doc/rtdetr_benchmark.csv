@@ -1,0 +1,7 @@
+model,technique,backend,mean_ms,std_ms,min_ms,max_ms,p50_ms,p95_ms,speedup_x,note,timestamp
+RT-DETR,Baseline,ORT_FP32,21.05,1.27,19.66,27.0,20.93,22.68,1.0,,2026-04-16 04:29:59
+RT-DETR,ORT_Optimized,ORT_FP32,20.5,0.49,19.76,22.01,20.33,21.61,1.027,,2026-04-16 04:30:02
+RT-DETR,FP16,ORT_FP16,0,0,0,0,0,0,0.0,N/A: type constraints in postprocessor,2026-04-16 04:30:02
+RT-DETR,INT8_PTQ,ORT_INT8_CPU,4697.34,793.88,3905.85,6366.84,4252.47,6078.36,0.004,CPU only. Attention accuracy risk.,2026-04-16 04:38:43
+RT-DETR,torch.compile,PyTorch_GPU,20.18,0.97,15.9,23.67,20.17,21.32,1.044,mode=default,2026-04-16 04:41:26
+RT-DETR,torch.compile+cuDNN_SDPA,PyTorch_GPU,20.24,1.15,16.04,26.88,20.15,21.42,1.04,Transformer Attn optimized,2026-04-16 04:41:29
